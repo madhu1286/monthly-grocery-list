@@ -1,0 +1,6 @@
+.vercel
+node_modules
+dist
+tsconfig.tsbuildinfo
+*.local
+.DS_Store
